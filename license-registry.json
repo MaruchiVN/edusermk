@@ -1,3 +1,4 @@
+
 {
   "version": 1,
   "licenses": [
@@ -9,6 +10,15 @@
       "origin": "https://ed22.engdis.com",
       "expiresAt": null,
       "createdAt": "2026-11-15T07:38:29.406Z"
+    },
+    {
+      "id": "HUNG-30",
+      "keyHash": "cd0287de6601e5e5372718119805de79495e9aa565d9c96b2473f43112801201",
+      "browserHash": "c63a1bd67662e3e6f3b249ce58a7a622f6db59d062b085fa594d850ad609a917",
+      "enabled": true,
+      "origin": "https://ed22.engdis.com",
+      "expiresAt": "2026-12-16T08:24:04.685Z",
+      "createdAt": "2026-11-16T08:24:04.685Z"
     }
   ]
 }
