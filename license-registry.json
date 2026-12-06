@@ -1,4 +1,3 @@
-
 {
   "version": 1,
   "licenses": [
@@ -19,6 +18,15 @@
       "origin": "https://ed22.engdis.com",
       "expiresAt": "2026-12-16T08:30:45.185Z",
       "createdAt": "2026-11-16T08:30:45.185Z"
+    },
+    {
+      "id": "V-tesss",
+      "keyHash": "83492a3d9f783f7b582ee716c43a5f6ec0cf6786bbeabfeb23669638c7837d82",
+      "browserHash": "e38395371d38182011e54fd8469554b702b16dcbe958a37ce10b396bd69e9114",
+      "enabled": true,
+      "origin": "https://ed22.engdis.com",
+      "expiresAt": null,
+      "createdAt": "2026-12-06T04:30:07.476Z"
     }
   ]
 }
